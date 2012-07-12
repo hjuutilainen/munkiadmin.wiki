@@ -1,0 +1,16 @@
+### MunkiAdmin 0.2.8
+Released 2012-07-12
+* Signed with a Developer ID to support Gatekeeper
+* Added support for storing admin notes in pkginfo files
+* Added support for minimum_munki_version key in pkginfo files
+* Changes to the package import workflow.
+* The search field in pkginfo list now searches admin notes by default
+* Moved the minimum and maximum OS version fields to Requirements tab
+* Changed the minimum and maximum OS version text fields to NSComboBoxes with autocomplete for common versions
+
+### MunkiAdmin 0.2.7
+Released 2012-04-26
+* Updated data model files with mogenerator version 1.26
+* Fixed binding issues in pkginfo editor
+* Added requires and supported_architectures to pkginfo import workflow
+* Creating a new pkginfo matches new values from existing pkginfos. Full list includes description, display_name, blocking_applications, maximum_os_version, minimum_os_version, pre_ and post (un)install scripts, unattended_install, unattended_uninstall, uninstall_method, uninstall_script and uninstaller_item_location
