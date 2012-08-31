@@ -1,3 +1,17 @@
+### MunkiAdmin 0.2.9
+Released 2012-08-31
+* Added support for destination_item in items_to_copy dictionary
+* Added support for optional key in receipts
+* Fixed a bug that caused a crash when running on Mac OS X 10.6
+* MunkiAdmin now displays alerts if munkitools are not installed (instead of just logging errors).
+* New icons for main window toolbar (from Glyphish Pro)
+* All graphics updated to support retina displays
+* Improvements for selecting pkginfo items for manifest
+* Tool tips for toolbar buttons
+* Creating new manifests writes them to disk immediately
+* Improved key checking when writing manifests to disk
+
+
 ### MunkiAdmin 0.2.8
 Released 2012-07-12
 * Signed with a Developer ID to support Gatekeeper
