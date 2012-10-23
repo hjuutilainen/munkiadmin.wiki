@@ -1,3 +1,13 @@
+### MunkiAdmin 0.2.10
+Released 2012-10-23
+* Support for installcheck_script and uninstallcheck_script keys
+* Pkginfo name field is now selectable but not editable
+* Pkginfo files of type nopkg should be displayed correctly
+* Changed installer type text field to combo box. It should now autocomplete accepted types.
+* More robust handling of the deprecated forced_install and forced_uninstall keys.
+* Added some new OS version templates for minimum and maximum OS version fields
+
+
 ### MunkiAdmin 0.2.9
 Released 2012-08-31
 * Added support for destination_item in items_to_copy dictionary
