@@ -1,3 +1,17 @@
+### MunkiAdmin 0.2.11
+Released 2013-01-28
+* New pkginfo "assimilator" functionality which allows copying properties from one pkginfo to another. (Right-click a pkginfo to open the assimilator window).
+* Support for installable_condition pkginfo key
+* Support for subdirectories in manifests directory
+* Improved logic for determining which pkginfos and manifests are edited
+* Added new preferences for importing
+* Disabled debug logging by default (for new MunkiAdmin installs)
+* Reloading a repository is now a lot faster
+* Manifest selection window now correctly remembers the previous search predicate
+* Added a new menu item for revealing the installer item in Finder
+* Path controls in package view now show the selected component in Finder
+
+
 ### MunkiAdmin 0.2.10
 Released 2012-10-23
 * Support for installcheck_script and uninstallcheck_script keys
