@@ -13,7 +13,7 @@ MunkiAdmin uses DevMate for the following features:
 
 DevMate also has its own [privacy policy](https://devmate.com/policy).
 
-If you have any questions about this, please contact me and I'll be happy to answer any questions you might have.
+Information received through DevMate is not (and will never be) shared, traded or sold to third parties. The same goes for any other information I might have received from you in an email, GitHub issue or anything else. If you have any questions about this, please contact me and I'll be happy to answer any questions you might have.
 
 ## MunkiAdmin Google Group
 
