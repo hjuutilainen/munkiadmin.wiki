@@ -1,8 +1,8 @@
 # Privacy Policy
 
-## Using MunkiAdmin Application:
+## Analytics Collected When Using MunkiAdmin:
 
-MunkiAdmin (version 1.2.3 and later) uses [DevMate](https://devmate.com) and includes the option to send reports with anonymous usage information. This information is used solely to help understand how MunkiAdmin is used. The information send to DevMate is not personally identifiable. You can also opt out of sending this information at any time by opening Preferences from MunkiAdmin menu and unchecking the "Send anonymous usage reports" checkbox.
+MunkiAdmin (version 1.2.3 and later) uses [DevMate](https://devmate.com) and includes the option to send reports with anonymous usage information, such as OS version, OS locale, MunkiAdmin version, computer model, etc. This information is used solely to help understand how MunkiAdmin is used. The information sent to DevMate is not personally identifiable. You can also opt out of sending this information at any time by opening Preferences from the MunkiAdmin menu and unchecking "Send anonymous usage reports".
 
 MunkiAdmin uses DevMate for the following features:
 
@@ -13,7 +13,7 @@ MunkiAdmin uses DevMate for the following features:
 
 DevMate also has its own [privacy policy](https://devmate.com/policy).
 
-Information received through DevMate is not (and will never be) shared, traded or sold to third parties. The same goes for any other information I might have received from you in an email, GitHub issue or anything else. If you have any questions about this, please contact me and I'll be happy to answer any questions you might have.
+Information received through DevMate is not (and will never be) shared, traded or sold to third parties. The same goes for any other information I may receive from you via Dropbox, in an email, as part of a GitHub issue, or otherwise. (Dropbox's privacy policy is [here](https://www.dropbox.com/privacy)). If you have any other concerns, please contact me and I'll be happy to answer any questions you might have.
 
 ## MunkiAdmin Google Group
 
