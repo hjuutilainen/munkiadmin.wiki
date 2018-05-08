@@ -13,8 +13,8 @@ Following conditions apply:
 * scripts should be saved in `<repository>/MunkiAdmin/scripts/` or `~/Library/Application Support/MunkiAdmin/scripts/`.
 * The presave scripts can abort the save by exiting with anything other than 0.
 * The pkginfo and manifest scripts are called with 2 arguments:
-  + $1: Full path to the pkginfo
-  + $2: File name of the pkginfo
+  + $1: Full path to the pkginfo or manifest
+  + $2: File name of the pkginfo or manifest
 * All of the scripts are called with the working directory set to the current repository root.
 
 ```
