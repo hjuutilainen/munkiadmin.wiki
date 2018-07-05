@@ -2,7 +2,7 @@
 
 ## Analytics Collected When Using MunkiAdmin:
 
-MunkiAdmin (version 1.3.0 and later) uses [DevMate](https://devmate.com) and includes the option to send an anonymous system profile every time the app is launched. The system profile includes the following information: MunkiAdmin version, OS X version and locale, CPU and GPU models, machine model and the amount of RAM and free disk space. This information is used solely to help understand how MunkiAdmin is used. The information sent to DevMate is not personally identifiable and does not include any information about your munki repository. You can also opt out of sending this information at any time by opening Preferences from the MunkiAdmin menu and unchecking "Send anonymous usage reports".
+MunkiAdmin (version 1.3.0 through 1.5.2) uses [DevMate](https://devmate.com) and includes the option to send an anonymous system profile every time the app is launched. The system profile includes the following information: MunkiAdmin version, OS X version and locale, CPU and GPU models, machine model and the amount of RAM and free disk space. This information is used solely to help understand how MunkiAdmin is used. The information sent to DevMate is not personally identifiable and does not include any information about your munki repository. You can also opt out of sending this information at any time by opening Preferences from the MunkiAdmin menu and unchecking "Send anonymous usage reports".
 
 MunkiAdmin uses DevMate for the following features:
 
