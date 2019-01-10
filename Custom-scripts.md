@@ -37,3 +37,11 @@ echo "Current user: $USER"
 git add "${FILE_PATH}"
 git commit -m "$USER edited pkginfo ${FILE_NAME} via MunkiAdmin"
 ```
+
+Note: You can use `sys.argv` to retrieve the file path and name arguments in Python:
+```
+#!/usr/bin/python
+import sys
+manifest_path = sys.argv[1]
+manifest_name = sys.argv[2]
+```
